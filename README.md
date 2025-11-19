@@ -1,3 +1,9 @@
+Integrantes
+RM550311 - GUSTAVO NEGRI
+RM98756 - LUCAS BONOMI
+RM550339 - GUILHERME BOLINA
+
+
 # DataWork: Dashboard Pessoal de Produtividade
 
 ## 📋 Sobre o Projeto
