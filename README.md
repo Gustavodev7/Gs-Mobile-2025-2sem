@@ -1,50 +1,163 @@
-# Welcome to your Expo app 👋
+# DataWork: Dashboard Pessoal de Produtividade
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📋 Sobre o Projeto
 
-## Get started
+Este aplicativo foi desenvolvido como parte do desafio **DataWork: Inteligência Analítica no Mundo Corporativo**. O objetivo é transformar dados em estratégias corporativas através de um dashboard inteligente que permite aos usuários gerenciar suas tarefas e visualizar sua produtividade.
 
-1. Install dependencies
+### Conceito
 
-   ```bash
-   npm install
-   ```
+O **Dashboard Pessoal de Produtividade** permite que os usuários:
+- Cadastrem tarefas com diferentes status (Pendente, Em Andamento, Concluída)
+- Acompanhem o progresso de suas atividades
+- Visualizem estatísticas de produtividade através de gráficos interativos
+- Mantenham seus dados salvos localmente no dispositivo
 
-2. Start the app
+## 🎯 Funcionalidades
 
-   ```bash
-   npx expo start
-   ```
+### 1. Gerenciamento de Tarefas
+- ✅ Adicionar novas tarefas
+- ✅ Atualizar status das tarefas (Pendente → Em Andamento → Concluída)
+- ✅ Excluir tarefas
+- ✅ Visualizar lista completa de tarefas
 
-In the output, you'll find options to open the app in a
+### 2. Dashboard de Produtividade
+- 📊 Gráfico de pizza mostrando distribuição de tarefas por status
+- 📈 Estatísticas em tempo real
+- 🎨 Interface visual intuitiva com cores diferenciadas por status
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 3. Persistência de Dados
+- 💾 Todos os dados são salvos localmente usando AsyncStorage
+- 🔄 Dados carregados automaticamente ao abrir o app
+- 📱 Funciona offline
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Tecnologias Utilizadas
 
-## Get a fresh project
+- **React Native**: Framework para desenvolvimento mobile
+- **TypeScript**: Tipagem estática para maior segurança no código
+- **Expo**: Plataforma para desenvolvimento e build
+- **AsyncStorage**: Persistência local de dados
+- **react-native-chart-kit**: Biblioteca para visualização de gráficos
+- **react-native-svg**: Suporte para gráficos vetoriais
 
-When you're ready, run:
+## 📦 Instalação e Configuração
 
+### Pré-requisitos
+
+- Node.js (versão 14 ou superior)
+- npm ou yarn
+- Expo CLI (instalado globalmente)
+- Expo Go app no celular (para testar) ou emulador Android/iOS
+
+### Passo a Passo
+
+1. **Clone o repositório**
 ```bash
-npm run reset-project
+git clone <URL_DO_REPOSITORIO>
+cd DataWorkApp
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Instale as dependências**
+```bash
+npm install
+```
 
-## Learn more
+3. **Inicie o projeto**
+```bash
+npm start
+```
+ou
+```bash
+expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. **Execute no dispositivo**
+   - Escaneie o QR Code com o app Expo Go (Android) ou Camera (iOS)
+   - Ou pressione `a` para Android emulator
+   - Ou pressione `i` para iOS simulator
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 📱 Como Usar
 
-## Join the community
+### Tela Principal - Lista de Tarefas
+1. Visualize todas as suas tarefas cadastradas
+2. Clique nos botões de status para atualizar o estado de cada tarefa
+3. Use o botão "Excluir" para remover tarefas
+4. Clique em "Adicionar Tarefa" para criar uma nova tarefa
+5. Clique em "Ver Dashboard" para visualizar suas estatísticas
 
-Join our community of developers creating universal apps.
+### Tela de Adicionar Tarefa
+1. Digite o título da tarefa no campo de texto
+2. Clique em "Adicionar" para salvar
+3. Clique em "Cancelar" para voltar sem salvar
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Dashboard de Produtividade
+1. Visualize o gráfico de pizza com a distribuição de tarefas
+2. Veja o total de tarefas cadastradas
+3. Cores do gráfico:
+   - 🔴 Vermelho: Tarefas Pendentes
+   - 🟡 Amarelo: Tarefas Em Andamento
+   - 🟢 Verde: Tarefas Concluídas
+4. Clique em "Voltar" para retornar à lista de tarefas
+
+## 📊 Estrutura do Projeto
+
+```
+DataWorkApp/
+├── components/
+│   ├── AddTask.tsx       # Componente para adicionar tarefas
+│   ├── TaskList.tsx      # Componente de lista de tarefas
+│   └── Dashboard.tsx     # Componente de dashboard com gráficos
+├── App.tsx               # Componente principal da aplicação
+├── types.ts              # Definições de tipos TypeScript
+├── package.json          # Dependências e scripts
+├── app.json              # Configurações do Expo
+└── README.md             # Este arquivo
+
+```
+
+## 🎨 Interface
+
+O aplicativo possui uma interface limpa e intuitiva com:
+- Fundo cinza claro (#f5f5f5) para melhor legibilidade
+- Cards brancos para cada tarefa
+- Botões coloridos para ações rápidas
+- Gráficos visuais para análise de dados
+
+## 💡 Conceito DataWork Aplicado
+
+Este aplicativo demonstra o conceito de **DataWork** através de:
+
+1. **Coleta de Dados**: Registro de tarefas e seus status
+2. **Análise de Dados**: Processamento das informações para gerar estatísticas
+3. **Visualização**: Dashboard com gráficos para insights rápidos
+4. **Tomada de Decisão**: Usuário pode identificar gargalos e melhorar produtividade
+5. **Engajamento**: Interface gamificada incentiva o acompanhamento constante
+
+## 🔧 Scripts Disponíveis
+
+```bash
+npm start          # Inicia o servidor de desenvolvimento
+npm run android    # Abre no emulador Android
+npm run ios        # Abre no simulador iOS
+npm run web        # Abre no navegador web
+npm run lint       # Executa o linter
+```
+
+## 📝 Requisitos Atendidos
+
+✅ Desenvolvido em React Native  
+✅ Utiliza AsyncStorage para persistência local  
+✅ Tema DataWork aplicado de forma criativa  
+✅ Interface funcional e intuitiva  
+✅ Código organizado e componentizado  
+✅ TypeScript para maior segurança  
+✅ README.md completo com instruções  
+
+## 🚀 Melhorias Futuras
+
+- [ ] Adicionar filtros por status
+- [ ] Implementar categorias de tarefas
+- [ ] Adicionar notificações de lembretes
+- [ ] Exportar relatórios em PDF
+- [ ] Modo escuro
+- [ ] Sincronização em nuvem (opcional)
+
